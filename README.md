@@ -1,2 +1,4 @@
 # learninggit
-i am trying to learn git
+I am trying to learn git
+<br>
+I am Arifa siddiqui 
